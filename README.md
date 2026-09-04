@@ -1,5 +1,5 @@
 # dunderbot-helper
-A bot to play minecraft with you. Currently WIP. Also will get detected by anticheats so don't go on servers like hypixel with it.
+An unfinished bot to play minecraft with you. It was originally meant as a challenge to create something without pathfinding. Will get detected by anticheats because mineflayer isn't vanilla-compliant so don't go on servers like hypixel with it.
 
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
